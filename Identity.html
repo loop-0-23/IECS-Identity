@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        #mbody{
+            background:linear-gradient(to top left , rgb(16, 74, 141)27%, rgb(255, 255, 255)180%);
+            width: 100%;
+            /* height: 100  vh; */
+            border-radius: 10px;
+        }
+        #heading{
+            text-align: center;
+            padding-top: 20px;
+            
+        }
+        #heading1st{
+            font-size: 50px;
+            color: rgb(255, 255, 255);
+            background-color: rgba(255, 255, 255, 0.295);
+            height:75px;
+            font-family: 'Courier New', Courier, monospace;
+            border-top: 5px solid rgb(255, 255, 255);
+            text-shadow: 4px 3px 4px rgb(0, 183, 255);
+        }
+        #heading1st2{
+            font-size: 30px;
+            color: rgb(255, 255, 255);
+            background-color: rgba(255, 255, 255, 0.295);
+            width: 600px;
+            height: 50px;
+            border-radius: 4px;
+            margin-left: 450px;
+            align-items: center;
+            padding-top: 5px;
+            font-family: 'Courier New', Courier, monospace;
+            border-top: 5px solid rgb(255, 255, 255);
+            text-shadow: 4px 3px 4px rgb(255, 45, 45);
+
+        }
+        #iddetails{
+            text-align: center;
+            padding-top: 20px;
+        }
+        #heading2nd{
+            font-size: 40px;
+            color: rgb(0, 0, 0);
+        }
+        #detailcard{
+            background-color: rgb(255, 255, 255);
+            width: 400px;
+            height: auto;
+            margin-left: auto;
+            margin-right: auto;
+            border-radius: 10px;
+        }
+        .details{
+            font-size: 25px;
+            color: rgb(0, 0, 0);
+        }
+        .inputs{
+            width: 200px;
+            height: auto;
+            border-radius: 5px;
+        }
+        #decor{
+            /* background-color: rgb(255, 255, 255); */
+            width: 100px;
+            /* height: 400px; */
+            height: 100vh;
+            border-radius: 5%;
+            margin-left: 50px;  
+            margin-top: 20px;
+            height: 270px;
+            border: 4px solid rgb(255, 255, 255);
+            background-color: rgba(240, 248, 255, 0.329);
+            z-index: 1;
+        }
+        #detailcard{
+            border: 2px solid rgb(255, 255, 255);
+            z-index: 2;
+            background:linear-gradient(to  right, rgba(255, 255, 255, 0.55), rgba(110, 170, 238, 0.715)200px);
+        }
+        #decor1{
+            position: absolute;
+            z-index: 0;
+        }
+        #decor{
+            position: relative;
+            color: rgb(255, 255, 255);
+            text-align: center;
+            font-size: 30px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-weight: 900;
+            text-shadow: 2px 2px 4px rgb(0, 183, 255);
+
+        }
+        #decor:hover{
+            box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.5), 0 0 10px rgb(255, 255, 255);
+            background:linear-gradient(to bottom right, rgb(255, 255, 255), rgb(16, 74, 141)200px);
+        }
+        #detailcard:hover{
+            box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.5), 0 0 10px rgb(255, 255, 255);
+            background:linear-gradient(to  right, rgba(110, 170, 238, 0.646)20%, rgba(255, 255, 255, 0.473)200px);
+        }
+        #heading1st:hover{   
+            box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.5), 0 0 10px rgb(255, 255, 255);
+            background-color: rgba(255, 255, 255, 0.5);
+            color: rgb(255, 255, 255);
+            text-shadow: 4px 3px 4px rgb(244, 195, 195);
+        }
+        #heading1st2:hover{
+            box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.5), 0 0 10px rgb(255, 255, 255);
+            background-color: rgba(255, 255, 255, 0.5);
+            color: rgb(255, 255, 255);
+            text-shadow: 4px 3px 4px rgb(136, 215, 249);
+        }
+        #heading2nd:hover{
+            box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.5), 0 0 10px rgb(255, 255, 255);
+            color: rgb(255, 255, 255);
+            text-shadow: 2px 2px 4px rgb(245, 243, 130);
+        }
+        #heading2nd{
+            font-family: 'Courier New', Courier, monospace;
+            color: antiquewhite;
+            background-color: rgba(255, 255, 255, 0.295);
+            border-bottom: 3px solid rgb(255, 255, 255);
+        }
+        .details{
+            box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.5), 0 0 10px rgb(255, 255, 255);
+            color: rgb(29, 112, 207);
+            height: 40px;
+            text-shadow: 2px 2px 2px rgba(255, 255, 255, 0.5);
+            font-family:'Cambria', 'Cochin', Georgia, Times, 'Times New Roman', serif;
+
+        }
+        .inputs:hover{
+            box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.5), 0 0 10px rgb(255, 255, 255);
+            background-color: rgba(255, 255, 255, 0.5);
+        }
+        .inputs{
+            /* border: 2px solid rgb(255, 255, 255); */
+            background-color: rgba(255, 255, 255, 0.5);
+            width: 200px;
+            align-items: center;
+            height: 30px;
+            font-family: 'Gill Sans', 'Gill Sans MT', 'Calibri', 'Trebuchet MS', sans-serif;
+            color: rgb(73, 169, 248);
+            text-shadow: black 1px 2px 4px;
+            font-size: 20px;
+            font-weight: 500;
+        }
+        #preview{
+            background-color: rgb(255, 255, 255);
+            width: 1450px;
+            height: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            border-radius: 10px;
+            border: 2px solid rgb(255, 255, 255);
+            background:linear-gradient(to  right, rgba(255, 255, 255, 0.55), rgba(110, 170, 238, 0.715)200px);
+        }  
+        #preview1{
+            font-size: 30px;
+            color: rgba(0, 140, 255, 0.813);
+            text-shadow: 2px 2px 4px rgb(255, 255, 255);
+            font-family:'OCR A';
+            font-weight: 900;
+            padding-top: 20px;
+            border-top: 5px solid rgb(255, 255, 255);
+            border-left: 5px solid rgb(255, 255, 255);
+            height: 40px;
+            width: 400px;
+            margin-left: 36%;
+            margin-top: 10px;
+            background-color: rgba(255, 255, 255, 0.5);
+            border-radius: 5px;
+            box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.5), 0 0 10px rgb(255, 255, 255);
+            /* text-align: center;
+            justify-items: center; */
+        } 
+        #preview1:hover{
+            box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.5), 0 0 10px rgb(255, 255, 255);
+            background-color: rgba(255, 255, 255, 0.5);
+            color: rgb(255, 255, 255);
+            text-shadow: 2px 2px 4px rgb(0, 140, 255);
+            border-top: 0px solid rgb(255, 255, 255);
+            border-left: 0px solid rgb(255, 255, 255);
+            border-right: 5px solid rgb(255, 255, 255);
+            border-bottom: 5px solid rgb(255, 255, 255);
+            text-align: center;
+            justify-items: center;
+        }
+        #generate{
+            background-color: rgba(255, 255, 255, 0.751);
+            color: rgb(0, 0, 0);
+            font-size: 20px;
+            font-weight: 500;
+            font-family: 'Segoe Print';
+            font-weight: 900;
+            width: 200px;
+            height: 40px;
+            border-radius: 5px;
+            margin-bottom: 3px;
+            border: 2px solid rgb(255, 255, 255);
+            color: rgb(73, 169, 248);
+        }
+        #generate:hover{
+            box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.5), 0 0 10px rgb(255, 255, 255);
+            background-color: rgba(255, 255, 255, 0.5);
+            color: rgb(255, 255, 255);
+            text-shadow: 2px 2px 4px rgb(0, 140, 255);
+            border: 2px solid rgb(255, 255, 255);
+            text-align: center;
+            justify-items: center;
+
+        }
+        #preview:hover{
+            box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.5), 0 0 10px rgb(255, 255, 255);
+            background:linear-gradient(to  right, rgba(110, 170, 238, 0.646), rgba(255, 255, 255, 0.473)200px);    
+        }
+        #card_1{
+            background-color: rgba(255, 255, 255, 0.436);
+            background: url('Screenshot 2026-02-14 233704.png');
+            width: 600px;
+            height: 250px;
+            margin-left: 20px;
+            /* margin-right: auto; */
+            margin-top: 20px;
+            border-radius: 10px;
+            border: 2px solid rgb(255, 255, 255);
+            box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.5), 0 0 10px rgb(255, 255, 255);
+            /* background:linear-gradient(to  right, rgba(255, 255, 255, 0.55), rgba(110, 170, 238, 0.715)200px); */
+        }
+        #head_card{
+            font-size: 30px;
+            color: rgb(163, 39, 35);
+            text-shadow: 2px 2px 4px rgb(247, 134, 134);
+            font-family:'Cambria', 'Cochin', Georgia, Times, 'Times New Roman', serif;
+            font-weight: 900;
+            /* padding-top: 20px; */
+            border-top: 3px solid rgb(255, 255, 255);
+            height: 20px;
+            width: 400px;
+            /* margin-left: 30%; */
+            margin-top: 100px;
+            /* background-color: rgba(255, 255, 255, 0.5); */
+            border-radius: 5px;
+        }
+        #card_2{
+            background-color: rgb(255, 255, 255);
+            width: 600px;
+            height: 40px;
+            margin-left: 0px;
+            margin-right: 0px;
+            margin-top: 1%;
+            /* border-radius: 10px; */
+            /* border: 2px solid rgb(255, 255, 255); */
+            background:linear-gradient(to  right, rgba(255, 255, 255, 0.55), rgba(110, 170, 238, 0.715)200px);
+        }
+        #preview_card{
+            /* background-color: rgb(255, 255, 255); */
+            /* background: url('Screenshot 2026-01-30 160255.png'); */
+            width: 1400px;
+            height: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+            margin-bottom: 10px;
+            border-radius: 10px;
+            border: 5px solid rgb(255, 255, 255);
+            background:linear-gradient(to  right, rgba(255, 255, 255, 0.55), rgba(110, 170, 238, 0.699)200px);
+        }
+        #card_pt_1{
+            background-color: rgb(255, 255, 255);
+            /* border-top: 2px solid rgb(255, 255, 255); */
+            border-left: 2px solid rgb(255, 255, 255);
+            border-right: 2px solid rgb(255, 255, 255);
+            width: 340px;
+            height: 185px;
+            margin-left: 5px;
+            margin-right: 0px;
+            margin-top: 3px;
+            border-radius: 10px;
+            text-align: left;
+            /* border: 2px solid rgb(255, 255, 255); */
+            background:linear-gradient(to  right, rgba(255, 255, 255, 0.797), rgba(110, 170, 238, 0.742)200px);
+        }
+        .details_m{
+            font-size: 25px;
+            border: 2px solid rgb(255, 255, 255);
+            color: rgb(155, 25, 25);
+            text-shadow: 1px 1px 2px rgba(245, 133, 133, 0.5);
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: 500;
+            padding-top: 10px;
+        }
+        #card_pt_2{
+            background-image: url('Screenshot 2026-02-15 012907.png');
+            display: flex;
+            width: 180px;
+            height: 185px;
+            margin-left: 55px;
+            margin-right: 0px;
+            margin-top: 0%;
+            margin-bottom: 20px;
+            border-radius: 15px;
+            border: 2px solid rgb(83, 83, 83);
+            /* border: 2px solid rgb(255, 255, 255); */
+            /* background:linear-gradient(to  right, rgba(255, 255, 255, 0.55), rgba(110, 170, 238, 0.82)200px); */
+        }
+        #card_pt_1,#card_pt_2{
+            display: flex;
+            flex-direction: column;
+        }
+        .details_n{
+            display: inline-block;
+            flex-direction: column;
+        }
+        #c_main{
+            display: flex;
+            flex-direction: row;
+            /* justify-content: center; */
+            background-color: rgba(240, 248, 255, 0.473);
+            height:  190px;
+            width: 590px;
+            margin-left: 5px;
+
+        }
+        /* #pic_pt{
+            background-color: rgba(240, 248, 255, 0.473);
+            height:  190px;
+            width: 190px;
+            margin-left: 5px;
+        } */
+    </style>
+</head>
+<body>
+    
+    <div id="mbody">
+        <div id="decor1">
+        <div id="decor">
+            あ <br> り<br>が<br>と<br>う<br>
+        </div>
+        </div>
+        <div id="heading">
+            <h1 id="heading1st">Create Your Identity</h1>
+            <h3 id="heading1st2">By IECS</h3>
+        </div>
+        
+        <div id="iddetails">
+            <h4 id="heading2nd">Enter Your Details</h4>
+            <div id="detailcard">
+                <h2 class="details" >Roll No. :- <input id="rollno" type="number" class="inputs"></h2><br>
+                <h2 class="details" >Name :- <input id="name" type="text" class="inputs"></h2><br>
+                <h2 class="details" >Course :- <input id="course" type="text" class="inputs"></h2><br>
+                <h2 class="details" >Gender :- <input id="gender" type="radio" name="gender" value="Male" class="gen"> Male <input class="gen" id="gender" type="radio" name="gender" value="Female"> Female</h2><br>
+                    <input type="submit" value="Generate ID Card!!" id="generate" onclick="generate()">
+
+            </div>
+            <div id="preview">
+                <div id="preview1">
+                    |Preview  Of  Your  ID|
+                </div>
+              
+
+            </div>
+
+        </div>              
+    </div>
+        
+    <script>
+       
+       function generate()
+       {
+        // let gender=document.getElementsByClassName("gen");
+        let main=document.getElementById("preview"); 
+        let Ndiv1=document.createElement("div"); 
+        let Ndiv2=document.createElement("div"); 
+        let Ndiv3=document.createElement("div"); 
+        let Ndiv4=document.createElement("div");
+        let Ndiv5=document.createElement("div");
+        let Nspan1=document.createElement("span"); 
+        let Nspan2=document.createElement("span");
+        let Nspan3=document.createElement("span");
+        let Nspan4=document.createElement("span");
+        let Nspan5=document.createElement("span");
+        let roll=document.getElementById("rollno").value; 
+        let name=document.getElementById("name").value; 
+        let course=document.getElementById("course").value;// Geted
+        let gender=document.querySelector('input[name="gender"]:checked').value; // Geted
+        // let br=document.createElement("br");
+
+        main.setAttribute("id","preview_card"); 
+        Ndiv1.setAttribute("id","card_1");  // "class","details_m"
+        Ndiv2.setAttribute("id","card_2"); 
+        Nspan1.setAttribute("id","head_card"); 
+        Ndiv3.setAttribute("id","card_pt_1"); 
+        Ndiv2.setAttribute("class","details_m");
+        // Nspan1.setAttribute("class","details_m");
+        Nspan2.setAttribute("class","details_m");
+        Nspan3.setAttribute("class","details_m");
+        Nspan4.setAttribute("class","details_m");
+        Nspan5.setAttribute("class","details_m");
+        Ndiv4.setAttribute("id","card_pt_2"); 
+        Ndiv3.setAttribute('class','details_n');
+        Ndiv4.setAttribute('class','details_n');
+        // Ndiv4.setAttribute("id","pic_pt");
+        Ndiv5.setAttribute("id","c_main");
+        
+
+        main.appendChild(Ndiv1);
+        Ndiv1.appendChild(Ndiv2);
+        Ndiv2.appendChild(Nspan1);
+        Nspan1.append("IECS Identity Card");
+        Ndiv1.appendChild(Ndiv5);
+        Ndiv5.appendChild(Ndiv3);
+        Ndiv3.appendChild(Nspan2);
+        Nspan2.append("Roll No. :- "+roll+" ");
+        Ndiv3.appendChild(Nspan3);
+        Nspan3.append("Name :- "+name+" ");
+        Ndiv3.appendChild(Nspan4);
+        Nspan4.append("Course :- "+course+" ");
+        Ndiv3.appendChild(Nspan5);
+        Nspan5.append("Gender :- "+gender+" ");
+        Ndiv5.appendChild(Ndiv4);
+        
+        // main.appendChild(Ndiv1);
+        // Ndiv1.appendChild(Ndiv2);
+        // Ndiv2.appendChild(Nspan1);
+        
+        // Nspan1.append("IECS Identity Card");
+        
+        // Ndiv1.appendChild(Ndiv3);
+        // Ndiv1.appendChild(Ndiv4);
+        // Ndiv3.appendChild(Nspan2);
+        
+        // Nspan2.append("Roll No. :- "+roll);
+        // Ndiv3.appendChild(Nspan3);
+        // Nspan3.append("Name :- "+name);
+        // Ndiv3.appendChild(Nspan4);
+        
+        // Nspan4.append("Course :- "+course);
+        // Ndiv3.appendChild(Nspan5);
+        // Nspan5.append("Gender :- "+gender);
+       }
+    </script>
+
+</body>
+</html>
